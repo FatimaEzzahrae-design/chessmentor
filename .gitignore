@@ -1,0 +1,24 @@
+# Environnement virtuel
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Fichiers temporaires et logs
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# Variables d'environnement et secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Exécutable Stockfish
+stockfish/stockfish.exe
